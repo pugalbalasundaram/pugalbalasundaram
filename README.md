@@ -78,7 +78,7 @@ I build practical AI applications that turn models into usable products — from
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=pugalbalasundaram&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" alt="Pugal's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=pugalbalasundaram&show_icons=true&theme=tokyonight&hide_border=true" alt="Pugal's GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pugalbalasundaram&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
 
 <br/>
@@ -87,7 +87,7 @@ I build practical AI applications that turn models into usable products — from
 
 <br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=pugalbalasundaram&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=pugalbalasundaram&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies" />
 
 </div>
 
