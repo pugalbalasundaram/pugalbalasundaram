@@ -85,10 +85,6 @@ I build practical AI applications that turn models into usable products — from
 
 <img src="https://streak-stats.demolab.com?user=pugalbalasundaram&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
-<br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=pugalbalasundaram&bg_color=0d1117&color=2c9cf0&line=2c5364&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" />
-
 </div>
 
 ---
