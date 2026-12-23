@@ -85,6 +85,14 @@ I build practical AI applications that turn models into usable products — from
 
 <img src="https://streak-stats.demolab.com?user=pugalbalasundaram&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pugalbalasundaram/pugalbalasundaram/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pugalbalasundaram/pugalbalasundaram/output/github-contribution-grid-snake.svg" />
+  <img width="95%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/pugalbalasundaram/pugalbalasundaram/output/github-contribution-grid-snake.svg" />
+</picture>
+
 </div>
 
 ---
