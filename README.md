@@ -39,6 +39,7 @@ I build practical AI applications that turn models into usable products — from
 | 🤖 [Aliya Chatbot](https://github.com/pugalbalasundaram/Aliya-Chatbot) | AI conversational system using NLP and deep learning for intent understanding and context-aware responses | NLP, Deep Learning, HTML |
 | 💼 [Portfolio](https://pugal-portfolio-two.vercel.app/) | Personal portfolio site — see the [repository](https://github.com/pugalbalasundaram/pugal-portfolio) | Next.js, TypeScript, Framer Motion, Three.js |
 
+| 🌐 [PulseGrid](https://github.com/pugalbalasundaram/PulseGrid) | Multi-agent AI city intelligence for Chennai: RAG cited answers, Gemini, isometric 3D city, trip planner, departures, parking, food, emergency, events | JavaScript, RAG, Gemini, Multi-Agent |
 | 🔍 [ResumeLens](https://github.com/pugalbalasundaram/ResumeLens) | ATS-style resume analyzer: keyword match score, missing skills and suggestions against any job description | Python, NLP, stdlib HTTP |
 | 🗣️ [TanglishSentiment](https://github.com/pugalbalasundaram/TanglishSentiment) | Tamil-English (Tanglish) sentiment classifier with negation/intensifier handling and explainable scoring | Python, NLP, Lexicon ML |
 | 📚 [DocuMind-RAG](https://github.com/pugalbalasundaram/DocuMind-RAG) | Document Q&A with from-scratch BM25 + TF-IDF hybrid retrieval and cited extractive answers, no API key needed | Python, RAG, BM25, TF-IDF |
