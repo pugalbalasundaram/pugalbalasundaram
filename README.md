@@ -39,6 +39,13 @@ I build practical AI applications that turn models into usable products — from
 | 🤖 [Aliya Chatbot](https://github.com/pugalbalasundaram/Aliya-Chatbot) | AI conversational system using NLP and deep learning for intent understanding and context-aware responses | NLP, Deep Learning, HTML |
 | 💼 [Portfolio](https://pugal-portfolio-two.vercel.app/) | Personal portfolio site — see the [repository](https://github.com/pugalbalasundaram/pugal-portfolio) | Next.js, TypeScript, Framer Motion, Three.js |
 
+| 🔍 [ResumeLens](https://github.com/pugalbalasundaram/ResumeLens) | ATS-style resume analyzer: keyword match score, missing skills and suggestions against any job description | Python, NLP, stdlib HTTP |
+| 🗣️ [TanglishSentiment](https://github.com/pugalbalasundaram/TanglishSentiment) | Tamil-English (Tanglish) sentiment classifier with negation/intensifier handling and explainable scoring | Python, NLP, Lexicon ML |
+| 📚 [DocuMind-RAG](https://github.com/pugalbalasundaram/DocuMind-RAG) | Document Q&A with from-scratch BM25 + TF-IDF hybrid retrieval and cited extractive answers, no API key needed | Python, RAG, BM25, TF-IDF |
+| 🎯 [SkillGap-AI](https://github.com/pugalbalasundaram/SkillGap-AI) | Skill-gap analyzer: weighted role match, gap report and phased learning roadmap | Python, Career AI |
+| 💸 [SpendSense](https://github.com/pugalbalasundaram/SpendSense) | Expense tracker with auto-categorization, budget alerts and monthly analytics charts | JavaScript, HTML, CSS |
+| 📝 [MeetScribe](https://github.com/pugalbalasundaram/MeetScribe) | Meeting notes to decisions, action items, owners and deadlines with Markdown/JSON export | Python, NLP |
+
 ### 🧠 Also built
 
 - **DWIE — Document & Web Intelligence Engine:** RAG system for PDF/web retrieval with hybrid BM25 + FAISS search and LLM response generation.
